@@ -10,7 +10,7 @@ The project is developed as a **scale-ready modular monolith**. Each implementat
 |---|---|---|
 | Gradle/Spring Boot foundation | `PROVEN` | Application starts; `/actuator/health` reports `UP` locally |
 | Java toolchain | `PROVEN` | Java 21 configured in `build.gradle` |
-| Quest status model | `IMPLEMENTED` | `QuestStatus` exists |
+| Quest status model | `IMPLEMENTED_NOT_PROVEN` | `QuestStatus` exists; accepted as part of the active Quest lifecycle gate |
 | Quest aggregate skeleton | `ACTIVE` | Factory and state fields exist; lifecycle methods remain TODO |
 | Persistence, security, messaging, production operations | `NOT_STARTED` | Introduced later by the course flow |
 
